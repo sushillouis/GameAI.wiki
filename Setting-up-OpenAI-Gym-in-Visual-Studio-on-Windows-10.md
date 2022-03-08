@@ -26,7 +26,7 @@ You can install python one of three ways
 
 I recommend the first method using Microsoft Store.
 
-![](img/tutorials/python-msstore.PNG)
+![](https://github.com/sushillouis/GameAI/blob/main/img/tutorials/python-msstore.PNG?raw=true)
 
 ## Visual Studio Install
 
@@ -34,19 +34,19 @@ Next lets setup our Visual Studio Environment.
 
 Install Visual Studio by downloading [Visual Studio Community](https://visualstudio.microsoft.com/downloads/) which will also install Visual Studio Installer.
 
-![](img/tutorials/vs-installer.PNG)
+![](https://github.com/sushillouis/GameAI/blob/main/img/tutorials/vs-installer.PNG?raw=true)
 
 Once you install your prefered version of Visual Studio click on the "Modify" button to get "Python Development" addons. You don't need to add any other versions of Python since it's already installed. 
 
 I don't recommend installing Python through Visual Studio because the environment varaibles will need to manually be resolved. 
 
-![vs-options](img/tutorials/vs-packages.PNG)
+![vs-options](https://github.com/sushillouis/GameAI/blob/main/img/tutorials/vs-packages.PNG?raw=true)
 
 ## Install OpenAI packages in Visual Studio
 
 Once installed open Visual Studio and create a new "Python Application" project.
 
-![](img/tutorials/new-project.PNG)
+![](https://github.com/sushillouis/GameAI/blob/main/img/tutorials/new-project.PNG?raw=true)
  
 In your new project make sure Python is set to the right version. (3.1 in our case)
 
@@ -56,15 +56,15 @@ Once the package manager opens search "gym" and you will see the following optio
 
 - Run command: pip install gym
 
-![](img/tutorials/install-gym.PNG)
+![](https://github.com/sushillouis/GameAI/blob/main/img/tutorials/install-gym.PNG?raw=true)
 
 You can verify gym was installed through your console window. Repeat the previous step if you have any other missing packages which usually pop up as import errors when you try to run code later on. 
 
-![](img/tutorials/console-gym.PNG)
+![](https://github.com/sushillouis/GameAI/blob/main/img/tutorials/console-gym.PNG?raw=true)
 
 You will also need to install package "pygame".
 
-![](img/tutorials/pygame.PNG)
+![](https://github.com/sushillouis/GameAI/blob/main/img/tutorials/pygame.PNG?raw=true)
 
 Now let's add some CartPole example code from the [docs](https://gym.openai.com/docs/).  
 
@@ -80,8 +80,8 @@ env.close()
 
 After you add your code snippet go ahead and run the python script with the "Start" button.
 
-![](img/tutorials/cartpole-code.PNG)
+![](https://github.com/sushillouis/GameAI/blob/main/img/tutorials/cartpole-code.PNG?raw=true)
 
 Success! You should see a cartpole window appear along with a console window in the background. 
 
-![](img/tutorials/cartpole.PNG)
+![](https://github.com/sushillouis/GameAI/blob/main/img/tutorials/cartpole.PNG?raw=true)

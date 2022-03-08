@@ -1,4 +1,4 @@
-In this tutorial, I will cover the steps necessary to set up an openai gym environment in Windows 10 using Visual studio. For this tutorial, I will demonstrate how to get the pole balancing example up and running.
+In this tutorial, I will cover the steps necessary to set up an OpenAI Gym environment and cartpole balancing simulation in Visual Studio on Windows 10.
 
 ## Python Install
 Stated in the [OpenAI documentation](https://gym.openai.com/docs/), you must have a python version greater than 3.5 installed.

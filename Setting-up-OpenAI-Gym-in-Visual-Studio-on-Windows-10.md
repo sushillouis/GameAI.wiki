@@ -26,7 +26,7 @@ You can install python one of three ways
 
 I recommend the first method using Microsoft Store.
 
-![](./img/tutorials/python-msstore.PNG)
+![](img/tutorials/python-msstore.PNG)
 
 ## Visual Studio Install
 
@@ -34,19 +34,19 @@ Next lets setup our Visual Studio Environment.
 
 Install Visual Studio by downloading [Visual Studio Community](https://visualstudio.microsoft.com/downloads/) which will also install Visual Studio Installer.
 
-![](./img/tutorials/vs-installer.PNG)
+![](img/tutorials/vs-installer.PNG)
 
 Once you install your prefered version of Visual Studio click on the "Modify" button to get "Python Development" addons. You don't need to add any other versions of Python since it's already installed. 
 
 I don't recommend installing Python through Visual Studio because the environment varaibles will need to manually be resolved. 
 
-![vs-options](./img/tutorials/vs-packages.PNG)
+![vs-options](img/tutorials/vs-packages.PNG)
 
 ## Install OpenAI packages in Visual Studio
 
 Once installed open Visual Studio and create a new "Python Application" project.
 
-![](./img/tutorials/new-project.PNG)
+![](img/tutorials/new-project.PNG)
  
 In your new project make sure Python is set to the right version. (3.1 in our case)
 
@@ -56,15 +56,15 @@ Once the package manager opens search "gym" and you will see the following optio
 
 - Run command: pip install gym
 
-![](./img/tutorials/install-gym.PNG)
+![](img/tutorials/install-gym.PNG)
 
 You can verify gym was installed through your console window. Repeat the previous step if you have any other missing packages which usually pop up as import errors when you try to run code later on. 
 
-![](./img/tutorials/console-gym.PNG)
+![](img/tutorials/console-gym.PNG)
 
 You will also need to install package "pygame".
 
-![](./img/tutorials/pygame.PNG)
+![](img/tutorials/pygame.PNG)
 
 Now let's add some CartPole example code from the [docs](https://gym.openai.com/docs/).  
 
@@ -80,8 +80,8 @@ env.close()
 
 After you add your code snippet go ahead and run the python script with the "Start" button.
 
-![](./img/tutorials/cartpole-code.PNG)
+![](img/tutorials/cartpole-code.PNG)
 
 Success! You should see a cartpole window appear along with a console window in the background. 
 
-![](./img/tutorials/cartpole.PNG)
+![](img/tutorials/cartpole.PNG)
